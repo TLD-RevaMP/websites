@@ -36,6 +36,9 @@
     <h1>How to install TLD RevaMP</h1>
     <p>TLD RevaMP is a mod for the beta branch of The Long Drive on Steam. It works on Windows, and on Linux and Steam Deck through Proton. The mod loader (BepInEx) comes in the same zip, so there's nothing else to download.</p>
 
+    <h2>Before December 25: keep the Unity version</h2>
+    <p>The Long Drive's Godot version is expected on December 25, and RevaMP can't run in it. Before Steam updates your game, back up your saves and copy the whole game folder somewhere outside Steam. The copy needs one small extra file to start: <a href="https://github.com/TLD-RevaMP/TLD-RevaMP/blob/dev/docs/KEEP-UNITY.md">the full steps, and what to do if Steam already updated</a>.</p>
+
     <h2>Before you start</h2>
     <ul>
       <li>Switch the game to the beta branch: Steam → right-click The Long Drive → <strong>Properties → Betas</strong> → <strong>beta</strong>. RevaMP doesn't run on the normal public version.</li>
@@ -45,7 +48,7 @@
 
     <h2>Windows</h2>
     <ol>
-      <li>Download <code>TLD-RevaMP-&lt;version&gt;.zip</code> from the <a href="https://github.com/TLD-RevaMP/TLD-RevaMP/releases/tag/v0.69.5">latest release</a>.</li>
+      <li>Download <code>TLD-RevaMP-&lt;version&gt;.zip</code> from the <a href="https://github.com/TLD-RevaMP/TLD-RevaMP/releases/tag/v0.70.0">latest release</a>.</li>
       <li>Steam → right-click The Long Drive → <strong>Manage → Browse local files</strong>. That opens the folder with <code>TheLongDrive.exe</code>.</li>
       <li>Copy everything from the zip into that folder. <code>winhttp.dll</code> has to end up next to <code>TheLongDrive.exe</code>.</li>
       <li>Start the game. When the mod has loaded, the main menu has a <strong>Mods</strong> button between Settings and Exit. <kbd>Page Up</kbd> shows the performance overlay with the version number.</li>
@@ -57,7 +60,9 @@
     <p>Without it, Proton ignores the mod loader and the game starts without RevaMP.</p>
 
     <h2>Updating</h2>
-    <p>Close the game and copy the new zip's files over the old ones, replacing them. Your saves and settings stay. Everyone you play with needs to update too, because players on different versions can't join each other.</p>
+    <p><strong>From 0.69.5 or older:</strong> close the game and copy the new zip's files over the old ones, replacing them. This is the last update you have to copy by hand.</p>
+    <p><strong>From 0.70.0 on:</strong> RevaMP checks for a new version on the main menu and asks before it installs anything: Update, Later or Skip this version. You can also check yourself, or turn the check off, under <strong>Settings → Revamp → Updates</strong>.</p>
+    <p>Your saves and settings stay. Everyone you play with needs to update too, because players on different versions can't join each other.</p>
 
     <h2>Removing it</h2>
     <p>Delete <code>winhttp.dll</code>, <code>doorstop_config.ini</code>, <code>.doorstop_version</code>, <code>changelog.txt</code> and the <code>BepInEx</code> folder from the game folder. On Linux, also clear the launch option.</p>

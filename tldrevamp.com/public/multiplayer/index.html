@@ -36,7 +36,7 @@
     <h1>The Long Drive multiplayer</h1>
     <p>The Long Drive has multiplayer only on its Steam beta branch (right-click the game → <strong>Properties → Betas</strong> → <strong>beta</strong>). It's still an experimental build. It gets unstable with more players, and when players drive far apart from each other.</p>
     <p>TLD RevaMP is a free and open source mod that replaces the beta's multiplayer with its own. Each player's game runs the cars, items and creatures near that player, so you can split up across the map and things still work for everyone. It runs over Steam, so you don't need port forwarding, Hamachi or Radmin VPN.</p>
-    <p>Everyone needs the game on the beta branch with the same RevaMP version <a href="/install/">installed</a>. The game refuses a version mismatch and says so.</p>
+    <p>Everyone needs the game on the beta branch with the same RevaMP version <a href="/install/">installed</a>. The game refuses a version mismatch and says so. If the host has a newer version, the message has an <strong>Update to join</strong> button.</p>
 
     <h2>Hosting</h2>
     <ol>
@@ -52,6 +52,16 @@
       <li>Click a friend who is hosting, then <strong>Join</strong>. Type the password if the game has one.</li>
     </ol>
     <p>Your game loads the host's world. Joining never touches your own saves.</p>
+    <p>If a join fails, a panel says what happened and what you can do about it, with a code you can copy into a bug report.</p>
+
+    <h2>Joining a friend who uses mods</h2>
+    <p>Everyone in a session needs the same mods. If yours differ from the host's, the join stops and a card lists what you need.</p>
+    <ol>
+      <li>Press <strong>Download &amp; quit</strong>. Every file has to match the host's exactly, or nothing is installed.</li>
+      <li>The game restarts with the host's mods and joins by itself. On Linux and Steam Deck it only quits, so start it again yourself.</li>
+      <li>The next time you start the game, your own mods are back.</li>
+    </ol>
+    <p>The card shows which mods come from RevaMP's own list and which come from another site the host chose. Those run someone else's code on your PC, so only download them if you trust the host. A mod the host installed by hand can't be downloaded: the card names the file and its folder, so you can ask the host for it.</p>
 
     <h2>While playing</h2>
     <p>The multiplayer menu lists the players and their ping, and has Mute, and Kick for the host. Leave or Stop hosting is in the same menu.</p>
